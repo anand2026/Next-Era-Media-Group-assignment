@@ -24,11 +24,15 @@ class HomeScreen extends ConsumerStatefulWidget {
 }
 
 class _HomeScreenState extends ConsumerState<HomeScreen> {
+  bool _hasShownDailyLoginDialog = false;
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      _checkDailyLoginReward();
+      if (!_hasShownDailyLoginDialog) {
+        _checkDailyLoginReward();
+      }
     });
   }
 
@@ -41,6 +45,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
           final reward = await ref.read(dailyLoginRewardProvider(user.id!).future);
 
           if (reward != null && mounted) {
+            _hasShownDailyLoginDialog = true;
             DailyLoginDialog.show(
               context,
               streak: reward['streak'] as int,
