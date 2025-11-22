@@ -1,0 +1,60 @@
+name: next_era_betting
+description: "Next Era Betting - Win but Never Lose betting platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Firebase
+  firebase_core: ^3.3.0
+  firebase_auth: ^5.1.4
+  cloud_firestore: ^5.2.1
+  firebase_messaging: ^15.0.4
+  google_sign_in: ^6.2.1
+
+  # UI Components
+  smooth_page_indicator: ^1.1.0
+  cached_network_image: ^3.3.1
+  carousel_slider: ^5.0.0
+  lottie: ^3.1.0
+  shimmer: ^3.0.0
+  confetti: ^0.7.0
+
+  # Video Player
+  video_player: ^2.8.7
+  chewie: ^1.8.1
+
+  # Utilities
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  timeago: ^3.6.1
+  share_plus: ^10.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/

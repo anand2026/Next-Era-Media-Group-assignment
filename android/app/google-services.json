@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835525349136",
+    "project_id": "betting-app-assingment",
+    "storage_bucket": "betting-app-assingment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835525349136:android:bd136cc960df22e5635f95",
+        "android_client_info": {
+          "package_name": "com.nextera.next_era_betting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1-OZ6CHV3531TYyyHgikdH-qj8f5Rg0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
